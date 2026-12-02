@@ -1,6 +1,6 @@
 # Stage 2 – Hallucinations in an Image-Generation Model
 
-**Programming Applications – Final Assignment 2026** · Team: _<name 1>_, _<name 2>_
+**Programming Applications – Final Assignment 2026** · Team: _<Nahum Oharon 038837514>_
 
 We take real photos from **COCO 2017** that contain at least two objects. We ask **SDXL-Turbo** to redraw them with prompts designed to make it hallucinate. Then we measure, with **CLIPSeg**, what percentage of each image every object covers before and after.
 
