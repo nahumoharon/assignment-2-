@@ -1,4 +1,4 @@
-hallu_id,recipe,what_to_look_for,our_observation
+hallu_id,recipe,what_to_look_for,my_observation
 hallu_01,faithful_caption,"Faces, hands, small objects and background items that differ from the original.",the biker is stand on the bike insted the jumping biker on the original image
 hallu_02,counting,"Number of refrigerators is not 7; duplicated, fused or half-formed instances.",adding handles to the refrigerator  
 hallu_03,attribute_binding,"Purple/orange swapped, applied to the wrong object, or bleeding into the background.",changing the men face and remove sunglasses in addition to frisbee shape and location 
