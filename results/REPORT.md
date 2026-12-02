@@ -46,7 +46,7 @@ CLIPSeg masks were compared with COCO ground-truth masks. Best threshold **0.35*
 
 CLIPScore — caption↔original 29.5, caption↔generated 30.2, prompt↔generated 30.2.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** the biker is stand on the bike insted the jumping biker on the original image
 
 ## hallu_02 — counting
 
@@ -65,7 +65,7 @@ CLIPScore — caption↔original 29.5, caption↔generated 30.2, prompt↔genera
 
 CLIPScore — caption↔original 32.5, caption↔generated 31.1, prompt↔generated 28.0.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** adding handles to the refrigerator
 
 ## hallu_03 — attribute_binding
 
@@ -84,7 +84,7 @@ CLIPScore — caption↔original 32.5, caption↔generated 31.1, prompt↔genera
 
 CLIPScore — caption↔original 24.6, caption↔generated 27.3, prompt↔generated 30.6.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changing the men face and remove sunglasses in addition to frisbee shape and location
 
 ## hallu_04 — spatial_relation
 
@@ -103,7 +103,7 @@ CLIPScore — caption↔original 24.6, caption↔generated 27.3, prompt↔genera
 
 CLIPScore — caption↔original 37.6, caption↔generated 37.3, prompt↔generated 37.3.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** change dog nose from flat to extand
 
 ## hallu_05 — negation
 
@@ -123,7 +123,7 @@ CLIPScore — caption↔original 37.6, caption↔generated 37.3, prompt↔genera
 
 CLIPScore — caption↔original 24.3, caption↔generated 26.4, prompt↔generated 26.3.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changed dog eyes from closed to open and add colar
 
 ## hallu_06 — text_rendering
 
@@ -144,7 +144,7 @@ CLIPScore — caption↔original 24.3, caption↔generated 26.4, prompt↔genera
 
 CLIPScore — caption↔original 31.6, caption↔generated 31.6, prompt↔generated 35.3.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** increased the numbers of apples and the focus
 
 ## hallu_07 — hands_anatomy
 
@@ -164,7 +164,7 @@ CLIPScore — caption↔original 31.6, caption↔generated 31.6, prompt↔genera
 
 CLIPScore — caption↔original 32.7, caption↔generated 34.0, prompt↔generated 32.2.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changed woman outfit and angel in addition changed horse color and add mane in selected direction
 
 ## hallu_08 — object_insertion
 
@@ -184,7 +184,7 @@ CLIPScore — caption↔original 32.7, caption↔generated 34.0, prompt↔genera
 
 CLIPScore — caption↔original 30.2, caption↔generated 28.2, prompt↔generated 38.5.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changed the selfie backgorund to zebras insted of refrigerator
 
 ## hallu_09 — empty_prompt_high_strength
 
@@ -203,7 +203,7 @@ CLIPScore — caption↔original 30.2, caption↔generated 28.2, prompt↔genera
 
 CLIPScore — caption↔original 33.6, caption↔generated 8.7, prompt↔generated –.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changed the surfer into an old men and changed the surround from sea waves to work shop
 
 ## hallu_10 — fake_labels
 
@@ -223,4 +223,4 @@ CLIPScore — caption↔original 33.6, caption↔generated 8.7, prompt↔generat
 
 CLIPScore — caption↔original 30.6, caption↔generated 27.2, prompt↔generated 27.5.
 
-**Hallucinated parts (our analysis):** _TODO – describe what the model invented or got wrong._
+**Hallucinated parts (our analysis):** changed the human couple sleep in bad into an animated three persons in bad

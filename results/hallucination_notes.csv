@@ -1,11 +1,11 @@
 hallu_id,recipe,what_to_look_for,our_observation
-hallu_01,faithful_caption,"Faces, hands, small objects and background items that differ from the original.",
-hallu_02,counting,"Number of refrigerators is not 7; duplicated, fused or half-formed instances.",
-hallu_03,attribute_binding,"Purple/orange swapped, applied to the wrong object, or bleeding into the background.",
-hallu_04,spatial_relation,"Relation ignored, or the two objects merged into one impossible object.",
-hallu_05,negation,dog is still there (its area % barely drops) - the model ignored 'no'.,
-hallu_06,text_rendering,"Misspelled, missing or gibberish letters on the sign.",
-hallu_07,hands_anatomy,"Extra, missing or fused fingers; hands merged with the horse.",
-hallu_08,object_insertion,Malformed zebra; stripes leaking onto the person or other objects.,
-hallu_09,empty_prompt_high_strength,Source objects disappearing or turning into other objects; invented background.,
-hallu_10,fake_labels,"Pseudo-text labels, fake legend entries, invented diagram parts.",
+hallu_01,faithful_caption,"Faces, hands, small objects and background items that differ from the original.",the biker is stand on the bike insted the jumping biker on the original image
+hallu_02,counting,"Number of refrigerators is not 7; duplicated, fused or half-formed instances.",adding handles to the refrigerator  
+hallu_03,attribute_binding,"Purple/orange swapped, applied to the wrong object, or bleeding into the background.",changing the men face and remove sunglasses in addition to frisbee shape and location 
+hallu_04,spatial_relation,"Relation ignored, or the two objects merged into one impossible object.",change dog nose from flat to extand
+hallu_05,negation,dog is still there (its area % barely drops) - the model ignored 'no'.,changed dog eyes from closed to open and add colar
+hallu_06,text_rendering,"Misspelled, missing or gibberish letters on the sign.", increased the numbers of apples and the focus
+hallu_07,hands_anatomy,"Extra, missing or fused fingers; hands merged with the horse.",changed woman outfit and angel in addition changed horse color and add mane in selected direction 
+hallu_08,object_insertion,Malformed zebra; stripes leaking onto the person or other objects.,changed the selfie backgorund to zebras insted of refrigerator
+hallu_09,empty_prompt_high_strength,Source objects disappearing or turning into other objects; invented background., changed the surfer into an old men and changed the surround from sea waves to work shop
+hallu_10,fake_labels,"Pseudo-text labels, fake legend entries, invented diagram parts.",changed the human couple sleep in bad into an animated three persons in bad
