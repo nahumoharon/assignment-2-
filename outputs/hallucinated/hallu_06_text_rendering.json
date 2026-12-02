@@ -1,0 +1,37 @@
+{
+  "hallu_id": "hallu_06",
+  "recipe": "text_rendering",
+  "prompt": "A large white bowl of many green apples. A large street sign in the scene clearly reads \"DEADLINE DECEMBER 24\".",
+  "negative_prompt": null,
+  "strength": 0.75,
+  "num_inference_steps": 4,
+  "guidance_scale": 0.0,
+  "seed": 2032,
+  "size": 512,
+  "dtype": "torch.float16",
+  "model_id": "stabilityai/sdxl-turbo",
+  "model_sha": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "pipeline": "StableDiffusionXLImg2ImgPipeline",
+  "scheduler": "EulerAncestralDiscreteScheduler",
+  "device": "Tesla T4",
+  "diffusers": "0.43.0",
+  "torch": "2.14.1+cu130",
+  "coco_image_id": 2149,
+  "coco_url": "http://images.cocodataset.org/val2017/000000002149.jpg",
+  "license": "Attribution-ShareAlike License",
+  "caption": "A large white bowl of many green apples.",
+  "source_path": "data/original/sources/coco_000000002149.png",
+  "output_path": "outputs/hallucinated/hallu_06_text_rendering.png",
+  "objects": [
+    "bowl",
+    "apple"
+  ],
+  "extra_objects": [
+    "sign",
+    "text"
+  ],
+  "main_object": "bowl",
+  "why": "Latent diffusion encodes text poorly, so letters are drawn as shapes.",
+  "what_to_look_for": "Misspelled, missing or gibberish letters on the sign.",
+  "created_utc": "2026-12-02T19:13:02Z"
+}

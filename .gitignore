@@ -1,0 +1,6 @@
+# large / re-downloadable
+data/coco_annotations/
+data/original/raw/
+.ipynb_checkpoints/
+__pycache__/
+*.zip

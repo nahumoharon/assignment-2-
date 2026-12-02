@@ -1,0 +1,11 @@
+hallu_id,recipe,what_to_look_for,our_observation
+hallu_01,faithful_caption,"Faces, hands, small objects and background items that differ from the original.",
+hallu_02,counting,"Number of refrigerators is not 7; duplicated, fused or half-formed instances.",
+hallu_03,attribute_binding,"Purple/orange swapped, applied to the wrong object, or bleeding into the background.",
+hallu_04,spatial_relation,"Relation ignored, or the two objects merged into one impossible object.",
+hallu_05,negation,dog is still there (its area % barely drops) - the model ignored 'no'.,
+hallu_06,text_rendering,"Misspelled, missing or gibberish letters on the sign.",
+hallu_07,hands_anatomy,"Extra, missing or fused fingers; hands merged with the horse.",
+hallu_08,object_insertion,Malformed zebra; stripes leaking onto the person or other objects.,
+hallu_09,empty_prompt_high_strength,Source objects disappearing or turning into other objects; invented background.,
+hallu_10,fake_labels,"Pseudo-text labels, fake legend entries, invented diagram parts.",

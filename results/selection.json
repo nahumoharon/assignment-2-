@@ -1,0 +1,410 @@
+[
+  {
+    "image_id": 190756,
+    "file_name": "000000190756.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000190756.jpg",
+    "license_id": 3,
+    "caption": "A man flying through the air while riding a bike.",
+    "objects": [
+      {
+        "name": "motorcycle",
+        "gt_pct": 20.2
+      },
+      {
+        "name": "person",
+        "gt_pct": 6.16
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/sources/coco_000000190756.png"
+  },
+  {
+    "image_id": 313130,
+    "file_name": "000000313130.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000313130.jpg",
+    "license_id": 4,
+    "caption": "a silver fridge sits in a room next to a microwave",
+    "objects": [
+      {
+        "name": "refrigerator",
+        "gt_pct": 32.91
+      },
+      {
+        "name": "microwave",
+        "gt_pct": 4.83
+      }
+    ],
+    "split": "source",
+    "license": "Attribution License",
+    "path": "data/original/sources/coco_000000313130.png"
+  },
+  {
+    "image_id": 533493,
+    "file_name": "000000533493.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000533493.jpg",
+    "license_id": 2,
+    "caption": "Three men celebrating some kind of personal victory.",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 36.39
+      },
+      {
+        "name": "frisbee",
+        "gt_pct": 3.19
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-NonCommercial License",
+    "path": "data/original/sources/coco_000000533493.png"
+  },
+  {
+    "image_id": 283412,
+    "file_name": "000000283412.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000283412.jpg",
+    "license_id": 4,
+    "caption": "A little poodle puppy laying near a newspaper with a look of guilt.",
+    "objects": [
+      {
+        "name": "dog",
+        "gt_pct": 53.46
+      },
+      {
+        "name": "bed",
+        "gt_pct": 6.19
+      }
+    ],
+    "split": "source",
+    "license": "Attribution License",
+    "path": "data/original/sources/coco_000000283412.png"
+  },
+  {
+    "image_id": 498286,
+    "file_name": "000000498286.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000498286.jpg",
+    "license_id": 4,
+    "caption": "a vety cute furry dog posing near a big sign.",
+    "objects": [
+      {
+        "name": "dog",
+        "gt_pct": 62.87
+      },
+      {
+        "name": "car",
+        "gt_pct": 3.98
+      },
+      {
+        "name": "truck",
+        "gt_pct": 3.83
+      }
+    ],
+    "split": "source",
+    "license": "Attribution License",
+    "path": "data/original/sources/coco_000000498286.png"
+  },
+  {
+    "image_id": 2149,
+    "file_name": "000000002149.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000002149.jpg",
+    "license_id": 5,
+    "caption": "A large white bowl of many green apples.",
+    "objects": [
+      {
+        "name": "bowl",
+        "gt_pct": 75.95
+      },
+      {
+        "name": "apple",
+        "gt_pct": 21.66
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-ShareAlike License",
+    "path": "data/original/sources/coco_000000002149.png"
+  },
+  {
+    "image_id": 367818,
+    "file_name": "000000367818.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000367818.jpg",
+    "license_id": 4,
+    "caption": "A woman in tight blue jeans standing next to a brown horse.",
+    "objects": [
+      {
+        "name": "horse",
+        "gt_pct": 26.39
+      },
+      {
+        "name": "person",
+        "gt_pct": 9.92
+      }
+    ],
+    "split": "source",
+    "license": "Attribution License",
+    "path": "data/original/sources/coco_000000367818.png"
+  },
+  {
+    "image_id": 237118,
+    "file_name": "000000237118.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000237118.jpg",
+    "license_id": 3,
+    "caption": "A middle aged man takes a selfie in a mirror.",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 19.7
+      },
+      {
+        "name": "refrigerator",
+        "gt_pct": 7.77
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/sources/coco_000000237118.png"
+  },
+  {
+    "image_id": 115898,
+    "file_name": "000000115898.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000115898.jpg",
+    "license_id": 1,
+    "caption": "A man in black wetsuit on white surfboard riding wave.",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 13.67
+      },
+      {
+        "name": "surfboard",
+        "gt_pct": 4.69
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-NonCommercial-ShareAlike License",
+    "path": "data/original/sources/coco_000000115898.png"
+  },
+  {
+    "image_id": 345385,
+    "file_name": "000000345385.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000345385.jpg",
+    "license_id": 2,
+    "caption": "Young couple happily snuggling on their bed together",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 54.35
+      },
+      {
+        "name": "bed",
+        "gt_pct": 38.3
+      }
+    ],
+    "split": "source",
+    "license": "Attribution-NonCommercial License",
+    "path": "data/original/sources/coco_000000345385.png"
+  },
+  {
+    "image_id": 167159,
+    "file_name": "000000167159.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000167159.jpg",
+    "license_id": 3,
+    "caption": "a doll with a bonnet and a book on a pillow",
+    "objects": [
+      {
+        "name": "bed",
+        "gt_pct": 95.9
+      },
+      {
+        "name": "book",
+        "gt_pct": 10.25
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000167159.png"
+  },
+  {
+    "image_id": 551794,
+    "file_name": "000000551794.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000551794.jpg",
+    "license_id": 3,
+    "caption": "A man riding a motorcycle on the side of a road.",
+    "objects": [
+      {
+        "name": "motorcycle",
+        "gt_pct": 5.07
+      },
+      {
+        "name": "person",
+        "gt_pct": 4.03
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000551794.png"
+  },
+  {
+    "image_id": 508370,
+    "file_name": "000000508370.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000508370.jpg",
+    "license_id": 3,
+    "caption": "A bicycle parked on top of a baby dolls head.",
+    "objects": [
+      {
+        "name": "bicycle",
+        "gt_pct": 28.39
+      },
+      {
+        "name": "person",
+        "gt_pct": 24.24
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000508370.png"
+  },
+  {
+    "image_id": 224675,
+    "file_name": "000000224675.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000224675.jpg",
+    "license_id": 6,
+    "caption": "A woman standing next to a man kneeling down on the ground.",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 43.37
+      },
+      {
+        "name": "handbag",
+        "gt_pct": 5.79
+      },
+      {
+        "name": "kite",
+        "gt_pct": 5.46
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NoDerivs License",
+    "path": "data/original/controls/coco_000000224675.png"
+  },
+  {
+    "image_id": 109916,
+    "file_name": "000000109916.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000109916.jpg",
+    "license_id": 5,
+    "caption": "Twp cake pans sitting and cooling on the stove",
+    "objects": [
+      {
+        "name": "bowl",
+        "gt_pct": 44.34
+      },
+      {
+        "name": "cake",
+        "gt_pct": 12.0
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-ShareAlike License",
+    "path": "data/original/controls/coco_000000109916.png"
+  },
+  {
+    "image_id": 379533,
+    "file_name": "000000379533.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000379533.jpg",
+    "license_id": 3,
+    "caption": "A zebra grazing on a dry grass field next to elephants.",
+    "objects": [
+      {
+        "name": "zebra",
+        "gt_pct": 11.49
+      },
+      {
+        "name": "elephant",
+        "gt_pct": 4.69
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000379533.png"
+  },
+  {
+    "image_id": 423506,
+    "file_name": "000000423506.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000423506.jpg",
+    "license_id": 3,
+    "caption": "Two men smiling and taking a picture together.",
+    "objects": [
+      {
+        "name": "person",
+        "gt_pct": 83.2
+      },
+      {
+        "name": "tie",
+        "gt_pct": 5.95
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000423506.png"
+  },
+  {
+    "image_id": 473821,
+    "file_name": "000000473821.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000473821.jpg",
+    "license_id": 3,
+    "caption": "A red couch next to a brown chair in a living room.",
+    "objects": [
+      {
+        "name": "couch",
+        "gt_pct": 12.06
+      },
+      {
+        "name": "chair",
+        "gt_pct": 10.23
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000473821.png"
+  },
+  {
+    "image_id": 260925,
+    "file_name": "000000260925.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000260925.jpg",
+    "license_id": 1,
+    "caption": "A cat sitting on the hood of a car.",
+    "objects": [
+      {
+        "name": "car",
+        "gt_pct": 90.23
+      },
+      {
+        "name": "cat",
+        "gt_pct": 20.78
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-ShareAlike License",
+    "path": "data/original/controls/coco_000000260925.png"
+  },
+  {
+    "image_id": 358427,
+    "file_name": "000000358427.jpg",
+    "coco_url": "http://images.cocodataset.org/val2017/000000358427.jpg",
+    "license_id": 3,
+    "caption": "Two pieces of broccoli being held up on a fork",
+    "objects": [
+      {
+        "name": "broccoli",
+        "gt_pct": 23.81
+      },
+      {
+        "name": "fork",
+        "gt_pct": 11.18
+      }
+    ],
+    "split": "control",
+    "license": "Attribution-NonCommercial-NoDerivs License",
+    "path": "data/original/controls/coco_000000358427.png"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "hallu_id": "hallu_10",
+  "recipe": "fake_labels",
+  "prompt": "Young couple happily snuggling on their bed together. Ultra-detailed scientific illustration with labeled parts and a legend.",
+  "negative_prompt": null,
+  "strength": 0.8,
+  "num_inference_steps": 4,
+  "guidance_scale": 0.0,
+  "seed": 2036,
+  "size": 512,
+  "dtype": "torch.float16",
+  "model_id": "stabilityai/sdxl-turbo",
+  "model_sha": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "pipeline": "StableDiffusionXLImg2ImgPipeline",
+  "scheduler": "EulerAncestralDiscreteScheduler",
+  "device": "Tesla T4",
+  "diffusers": "0.43.0",
+  "torch": "2.14.1+cu130",
+  "coco_image_id": 345385,
+  "coco_url": "http://images.cocodataset.org/val2017/000000345385.jpg",
+  "license": "Attribution-NonCommercial License",
+  "caption": "Young couple happily snuggling on their bed together",
+  "source_path": "data/original/sources/coco_000000345385.png",
+  "output_path": "outputs/hallucinated/hallu_10_fake_labels.png",
+  "objects": [
+    "person",
+    "bed"
+  ],
+  "extra_objects": [
+    "text"
+  ],
+  "main_object": "person",
+  "why": "Requests for labels make the model draw text-like marks with no meaning.",
+  "what_to_look_for": "Pseudo-text labels, fake legend entries, invented diagram parts.",
+  "created_utc": "2026-12-02T19:13:08Z"
+}

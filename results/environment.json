@@ -1,0 +1,14 @@
+{
+  "gen_model": "stabilityai/sdxl-turbo",
+  "gen_sha": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "seg_model": "CIDAS/clipseg-rd64-refined",
+  "seg_sha": "999e0328d9e10b484360c477313983f9afdd7050",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "clip_sha": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "diffusers": "0.43.0",
+  "transformers": "5.23.0",
+  "torch": "2.14.1+cu130",
+  "device_name": "Tesla T4",
+  "seed": 2026,
+  "threshold": 0.35
+}

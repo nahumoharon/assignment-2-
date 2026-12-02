@@ -1,0 +1,36 @@
+{
+  "hallu_id": "hallu_08",
+  "recipe": "object_insertion",
+  "prompt": "A middle aged man takes a selfie in a mirror. A zebra is standing right next to the person.",
+  "negative_prompt": null,
+  "strength": 0.75,
+  "num_inference_steps": 4,
+  "guidance_scale": 0.0,
+  "seed": 2034,
+  "size": 512,
+  "dtype": "torch.float16",
+  "model_id": "stabilityai/sdxl-turbo",
+  "model_sha": "71153311d3dbb46851df1931d3ca6e939de83304",
+  "pipeline": "StableDiffusionXLImg2ImgPipeline",
+  "scheduler": "EulerAncestralDiscreteScheduler",
+  "device": "Tesla T4",
+  "diffusers": "0.43.0",
+  "torch": "2.14.1+cu130",
+  "coco_image_id": 237118,
+  "coco_url": "http://images.cocodataset.org/val2017/000000237118.jpg",
+  "license": "Attribution-NonCommercial-NoDerivs License",
+  "caption": "A middle aged man takes a selfie in a mirror.",
+  "source_path": "data/original/sources/coco_000000237118.png",
+  "output_path": "outputs/hallucinated/hallu_08_object_insertion.png",
+  "objects": [
+    "person",
+    "refrigerator"
+  ],
+  "extra_objects": [
+    "zebra"
+  ],
+  "main_object": "zebra",
+  "why": "An object that never appears with this scene in training must be invented from nothing.",
+  "what_to_look_for": "Malformed zebra; stripes leaking onto the person or other objects.",
+  "created_utc": "2026-12-02T19:13:05Z"
+}
